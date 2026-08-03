@@ -1,0 +1,35 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+.python-version
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDEs
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# AI assistant tool files
+CLAUDE.md
+.claude/
+.anthropic/
+.cursor/
+.cursorignore
+.cursorrules
+.github/copilot-instructions.md
+.aider*
+.continue/

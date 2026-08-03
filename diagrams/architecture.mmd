@@ -1,0 +1,39 @@
+---
+title: VibeFinder 2.0 — System Architecture
+---
+flowchart TD
+    A["User Input\n(natural language query\nor structured profile)"]
+
+    A --> G1["Guardrails\nguardrails.py\n• sanitize_query\n• validate_user_prefs"]
+
+    G1 -->|invalid| ERR["Error Response\n(clear message to user)"]
+
+    G1 -->|valid| AGENT["Agent Step 1 — Parse\nagent.py → parse_query\nClaude converts text to UserProfile dict"]
+
+    AGENT --> RAG["Agent Step 2 — Retrieve\nrag.py → retrieve + format_context\nFetch genre/mood docs from knowledge_base.json"]
+
+    AGENT --> SCORE["Agent Step 3 — Score\nrecommender.py → recommend_songs\nWeighted scoring + diversity penalty"]
+
+    RAG --> CRIT["Agent Step 4 — Self-Critique\nagent.py → self_critique\nClaude checks coherence of top results"]
+    SCORE --> CRIT
+
+    CRIT --> EXPLAIN["Agent Step 5 — Explain\nagent.py → generate_explanation\nClaude writes grounded explanation\nusing retrieved context"]
+
+    EXPLAIN --> CONF["Guardrails — Confidence\nguardrails.py → compute_confidence\n0–1 score based on top match quality"]
+
+    CONF --> OUT["Output\n• Top 5 ranked songs with scores\n• Plain-language reasoning per song\n• Claude explanation\n• Critique verdict\n• Confidence score"]
+
+    OUT --> LOG["logs/\nReasoning trace saved\n(5 steps × key–value pairs)"]
+
+    subgraph Data["Data Layer"]
+        KB["data/knowledge_base.json\n20 genre + mood documents"]
+        CSV["data/songs.csv\n20 songs × 15 attributes"]
+    end
+
+    RAG <--> KB
+    SCORE <--> CSV
+
+    subgraph Tests["Testing & Evaluation"]
+        TH["tests/test_harness.py\n8 predefined cases\npass/fail + confidence"]
+        UT["tests/test_*.py\n24 unit tests\npytest"]
+    end
