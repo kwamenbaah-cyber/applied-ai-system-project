@@ -1,0 +1,109 @@
+{
+  "documents": [
+    {
+      "id": "genre_pop",
+      "tags": ["pop", "indie pop"],
+      "content": "Pop music prioritizes catchy hooks, polished production, and broad emotional accessibility. It thrives on verse-chorus structure and tends toward mid-to-high energy. Listeners drawn to pop usually want music that feels immediately rewarding — songs that are easy to sing along to and emotionally uplifting. Common listening contexts: working out, commuting, social gatherings."
+    },
+    {
+      "id": "genre_lofi",
+      "tags": ["lofi"],
+      "content": "Lo-fi hip hop is defined by its intentionally imperfect audio: vinyl crackle, muffled drums, and warm, slightly off-pitch instruments. The tempo is slow (60–90 BPM), the energy is low, and the emotional register is nostalgic and introspective. Lo-fi listeners typically want background music that does not demand attention — ideal for studying, reading, or late-night wind-downs."
+    },
+    {
+      "id": "genre_edm",
+      "tags": ["EDM"],
+      "content": "Electronic Dance Music spans a wide spectrum but is unified by producer-driven production, synthesized sounds, and a strong rhythmic pulse built for dancing. Energy is almost always high (0.80+), BPM runs from 120 to 175 depending on subgenre, and valence tends to be moderate-to-high. EDM listeners want to feel physical momentum — best for workouts, clubs, or high-focus flow states."
+    },
+    {
+      "id": "genre_rock",
+      "tags": ["rock", "metal"],
+      "content": "Rock music centers on guitar-driven arrangements, strong backbeats, and emotional intensity ranging from anthemic to aggressive. Energy is typically high. Metal pushes energy, distortion, and tempo to extremes. Rock and metal listeners value emotional release and raw power — useful for high-intensity workouts, driving, or processing strong emotions."
+    },
+    {
+      "id": "genre_jazz",
+      "tags": ["jazz"],
+      "content": "Jazz is characterized by improvisation, complex chord progressions, and syncopated rhythms. Energy varies widely — from quiet trio settings to energetic big-band arrangements. Lounge and cool jazz tends toward low energy and a contemplative mood. Jazz listeners appreciate musical complexity and reward careful listening. Common contexts: background ambiance, late-night relaxation, creative work."
+    },
+    {
+      "id": "genre_synthwave",
+      "tags": ["synthwave"],
+      "content": "Synthwave is a retrowave electronic genre inspired by 1980s film scores and arcade game music. It features analog synthesizers, gated reverb, and a cinematic, often moody atmosphere. Energy is moderate-to-high but the emotional tone is more melancholic or dramatic than danceable EDM. Synthwave listeners often work or game to it — the nostalgia and tension create a focused, slightly atmospheric headspace."
+    },
+    {
+      "id": "genre_ambient",
+      "tags": ["ambient"],
+      "content": "Ambient music prioritizes texture and atmosphere over melody or rhythm. It is intentionally unobtrusive — designed to modify the sonic environment rather than demand attention. Energy is very low, instrumentalness is high, and tempo is either slow or absent. Listeners use ambient music for deep focus, meditation, sleep, or background texture during creative work."
+    },
+    {
+      "id": "genre_folk",
+      "tags": ["folk", "country"],
+      "content": "Folk and acoustic country music center on storytelling, acoustic instrumentation, and organic sound. Energy is low-to-moderate, acousticness is very high, and the emotional range is wide — from uplifting singalongs to mournful ballads. These genres reward lyrical attention and evoke a sense of place and community. Common contexts: road trips, campfires, reflective evenings."
+    },
+    {
+      "id": "genre_classical",
+      "tags": ["classical"],
+      "content": "Classical music spans centuries and includes orchestral, chamber, and solo instrumental forms. For focus and study use cases, solo piano and chamber music tend to work best — low energy, high instrumentalness, no lyrics to distract. Classical listeners seeking calm often gravitate toward slower tempos and soft dynamics. It is one of the most reliable genres for deep cognitive work."
+    },
+    {
+      "id": "genre_hiphop",
+      "tags": ["hip-hop", "R&B"],
+      "content": "Hip-hop and R&B share rhythmic sophistication and a strong groove. Hip-hop features rapping (high speechiness) and beat-driven production; R&B leans toward melodic vocals, smooth production, and emotional warmth. Energy varies — trap is high-energy, smooth R&B is mid-energy. Both are excellent for confidence-building, working out, or social settings."
+    },
+    {
+      "id": "genre_latin",
+      "tags": ["latin"],
+      "content": "Latin music encompasses diverse genres (reggaeton, salsa, bossa nova, etc.) united by rhythmic complexity and high danceability. Energy is typically high, valence is high, and tempo is brisk. Latin music is strongly associated with social dancing and celebratory moods — it reliably produces physical energy and positive emotion in most listeners."
+    },
+    {
+      "id": "mood_happy",
+      "tags": ["happy"],
+      "content": "Happy music is characterized by high valence (emotional positivity), major key harmonics, upbeat tempo, and lyrics or sonic cues associated with celebration, joy, or excitement. Listeners seeking happy music usually want an immediate mood lift — songs that feel energizing and optimistic. Works best when the energy is also moderate-to-high."
+    },
+    {
+      "id": "mood_chill",
+      "tags": ["chill"],
+      "content": "Chill music combines low-to-moderate energy with a sense of calm and ease. It is not sad or tense — it is relaxed and comfortable. Chill listeners want music that reduces mental load and supports a settled, present state. Works well for unwinding after work, social hangs, or as a softer study companion compared to ambient."
+    },
+    {
+      "id": "mood_intense",
+      "tags": ["intense"],
+      "content": "Intense music maximizes energy, drive, and emotional weight. It is typically fast, loud, and rhythmically forceful. Listeners reach for intense music when they need activation — pre-workout, deadline crunch, gaming, or emotional catharsis. Valence varies: some intense music is triumphant, some is aggressive."
+    },
+    {
+      "id": "mood_moody",
+      "tags": ["moody"],
+      "content": "Moody music sits in an emotionally complex space — often melancholic, atmospheric, or introspective without being purely sad. It tends toward lower valence but still has drive or texture. Listeners in a reflective or nostalgic headspace gravitate here. Good for late-night drives, creative writing, or emotional processing."
+    },
+    {
+      "id": "mood_relaxed",
+      "tags": ["relaxed"],
+      "content": "Relaxed music is close to chill but slightly warmer and more organic — often acoustic and slower. It promotes genuine physical relaxation rather than just mental ease. Works for wind-down routines, reading, yoga, or gentle background sound. Higher acousticness and lower BPM are reliable signals."
+    },
+    {
+      "id": "mood_focused",
+      "tags": ["focused"],
+      "content": "Focused music is optimized for cognitive work — it needs to be engaging enough to block distracting thoughts but not so interesting that it pulls attention away from the task. Lo-fi, classical, and ambient tracks with high instrumentalness and no lyrics work best. Moderate energy (0.3–0.55) and consistent tempo are key features."
+    },
+    {
+      "id": "combo_lofi_chill",
+      "tags": ["lofi", "chill", "focused"],
+      "content": "The lofi-chill combination is the most popular study music context. Listeners want a sonic environment that is warm and undemanding — something that signals 'safe to focus' without demanding active listening. Tracks in this space typically have BPM between 65–90, energy between 0.25–0.50, and high instrumentalness. The imperfections (crackle, slight pitch drift) actually help by signaling 'this is background' to the listener's brain."
+    },
+    {
+      "id": "combo_edm_intense",
+      "tags": ["EDM", "intense"],
+      "content": "High-energy EDM for intense listening contexts (workouts, gaming, high-focus sprints) works best when BPM stays above 130 and energy above 0.85. The listener's nervous system is being deliberately activated — drops and builds are key. Valence matters less here than pure drive and momentum."
+    },
+    {
+      "id": "combo_pop_happy",
+      "tags": ["pop", "happy"],
+      "content": "Pop-happy is the mainstream feel-good zone. Songs here are immediately accessible, feature memorable hooks, and have high valence (0.75+) and moderate-to-high energy (0.65–0.90). The listener wants to feel good fast — these songs deliver instant emotional reward. Good for mood boosts, social settings, and commuting."
+    },
+    {
+      "id": "combo_synthwave_moody",
+      "tags": ["synthwave", "moody"],
+      "content": "Synthwave-moody is a niche but compelling combination: the retrofuturistic sound creates a cinematic tension that rewards being in a reflective or slightly melancholic headspace. Energy is moderate, valence is low-to-mid, and the synthesizer textures do the emotional heavy lifting. This combination is particularly popular for late-night focused creative work or gaming sessions that call for atmosphere."
+    }
+  ]
+}
